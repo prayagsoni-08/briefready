@@ -182,4 +182,4 @@ These are future improvements, not current features.
 **realAi** · Prayag Soni (solo participant), IIIT Delhi  
 CodePulse 48 Hackathon · We Code Coders
 
-AI assistance: ChatGPT for brainstorming, proposal writing/layout and documentation; Claude (Anthropic) for application code, tests and initial submission notes; Gemini for runtime extraction. The participant is responsible for implementation decisions, deployment and final review.
+AI assistance: Codex for brainstorming, application debuging , tests and initial submission notes.
